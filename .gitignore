@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.ipynb_checkpoints/
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.env
+
+# IDE
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Large rasters (optional: commit small data, ignore large downloads)
+# data/meuse/*.tif
+# data/meuse/*.asc
+
+# Outputs
+output/
