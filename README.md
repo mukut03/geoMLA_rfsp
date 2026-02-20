@@ -26,9 +26,16 @@ Modular Python implementation of GeoMLA/RFsp for spatial prediction (Meuse zinc 
    ```
    Outputs are written to `output/meuse_grid_predictions_all.csv`.
 
+4. **Or run the notebook** (same workflow with figures)
+   ```bash
+   jupyter notebook notebooks/Meuse_RFsp_demo.ipynb
+   ```
+   The notebook uses the package to reproduce the README workflow and saves comparison figures to `output/`.
+
 ## Layout
 
-- `data/meuse/` — Meuse points, grid, and rasters (after running `download_data.py`).
+- `data/meuse/` — Meuse points, grid, and rasters (after running `download_data.py` or copy from GeoMLA).
 - `src/geoMLA_rfsp/` — Package: `config`, `data_io`, `buffer_distances`, `covariates`, `rfsp`, `kriging`.
-- `scripts/download_data.py` — Fetches and stores data.
+- `scripts/download_data.py` — Fetches rasters from GitHub, or copies from a local GeoMLA clone if download fails.
 - `scripts/run_demo.py` — Runs the full pipeline using the package API.
+- `notebooks/Meuse_RFsp_demo.ipynb` — Notebook that runs the same workflow with inline figures.
